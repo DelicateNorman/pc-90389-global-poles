@@ -1,0 +1,13 @@
+Budget W upper estimate 0.3646636794
+Combined degree fraction 0.4170000000
+Dimension margins 0.0003720000 0.0010869154
+Lower estimates W, mixed 0.0607494244 0.0613659814
+Lower estimates overlap, shallow, deep 0.0609886692 0.0606100000 0.0605340000
+Rejected bad full-core, excessive degree and excessive decay parameters
+Jacobi sum, translated coefficients and ODE checked for 63 cases
+Symbolic pole interchange and chordal product exact
+Eight bidegree divisions passed, 16 omitted-endpoint tests failed as intended
+Five sphere grids, omitted degrees 9 through 13. Max normalized moment below 1e-12
+All ten damaged formulas have a moment above 1e-6
+Convolution band tested about three axes
+Eight arrays of 768 directions, with empty, intermediate and full cores
